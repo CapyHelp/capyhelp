@@ -14,6 +14,6 @@ Public issues can be read by anyone. Keep passwords, API keys, `.env` files,
 League lockfiles, authentication tokens and unrelated personal information out
 of reports. Review any diagnostic excerpt before sharing it.
 
-For **Coach engine offline**, first install version 0.1.1 or newer and restart
+For **Coach engine offline**, first install the latest version and restart
 CapyHelp. Do not try to fix the installed app by running commands that require
 the developer's Python environment.

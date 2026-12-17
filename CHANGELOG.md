@@ -1,5 +1,40 @@
 # Release notes
 
+## 0.7.0
+
+- Use far less memory during a game: about 38 MB instead of about 442 MB when the
+  window is behind League or minimized (measured on one PC with a simulated game).
+  The page closes while nobody can see it and comes back where you left it.
+- Draw the in-game overlay and ability highlight directly with Windows, without a
+  browser. They look and behave the same.
+- Replace the statistics database with a compact one. Builds are identical and
+  lookups are about 17 times faster.
+- Cut the CPU use of the open window from about 60% to 3-9% of one core.
+- Run the coach engine at a lower priority than the game.
+- Make the setup window smaller and simpler, and the download 26 MB.
+
+## 0.6.1
+
+- Add CapyHelp's own setup window, for installing and updating.
+
+## 0.6.0
+
+- Add a Home page with rank, LP history, recent games, champions and a focus area.
+
+## 0.4 and 0.5
+
+- Add the in-game item overlay, which can be moved and locked.
+- Add a highlight around the ability to level next.
+- Improve the lane coach.
+- Fix upgraded boots being treated as if you had no boots.
+
+## 0.3.4
+
+- Add champion and ban suggestions from your role, lane and both teams.
+- Add complete six-item builds, starting items and a clearer item-set layout.
+- Say when a recommendation uses another role's data or pooled late-item statistics.
+- Improve item-set import checks, off-role picks and champions that do not buy boots.
+
 ## 0.1.1
 
 - Fix installed-app startup when Windows returns an extended resource path that
@@ -18,7 +53,8 @@ and display the expected dataset.
 
 ## Known limitations
 
-- A full post-game summary is planned and is not available in this version.
+- The overlay needs League in Borderless or Windowed mode.
+- The installer is not code-signed, so Windows may show a warning.
 - Application updates and dataset updates are not automatic.
 - Results can be less representative for bot games, off-role picks and sparse matchups.
 - Item win rates are observational and may reflect players already being ahead.

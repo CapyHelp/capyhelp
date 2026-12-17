@@ -13,17 +13,24 @@ own Riot Developer API key or a separate Python installation.
 ## Install
 
 1. Open this repository's Releases section.
-2. Download the latest `CapyHelp_<version>_x64-setup.exe` asset.
-3. Run the installer and follow its prompts.
-4. Open CapyHelp from the Start menu, then open the League client.
+2. Download the latest `CapyHelp-Setup-<version>.exe` asset.
+3. Run it and press **Install**. You can change the folder first.
+4. Press **Open CapyHelp**, then open the League client.
 
-The version 0.1.1 download is about 30 MB (28.63 MiB). Installed application files
-use roughly 86 MB, excluding WebView2 and growing user caches.
+The version 0.7.0 download is about 26 MB. Installed application files use roughly
+60 MB, excluding WebView2 and growing user caches.
+
+The installer is not code-signed, so Windows may show a warning. You can compare
+the file's SHA-256 with the one in `checksums/`:
+
+```powershell
+Get-FileHash .\CapyHelp-Setup-0.7.0.exe
+```
 
 ## Update
 
-Close CapyHelp, run the newer release's installer, and reopen it from the Start
-menu. Automatic application updates are not currently implemented.
+Run the newer release's setup. It closes CapyHelp if it is open and keeps your
+games, LP history and settings. Automatic application updates are not currently implemented.
 
 ## Check the connection
 
@@ -34,8 +41,9 @@ show that the client is connected. Coaching begins in champion select.
 ## Troubleshooting
 
 If the app says **Coach engine offline**, restart it and ensure you are running
-the latest installed version. Version 0.1.1 fixes the startup problem present in
-the initial 0.1.0 installer.
+the latest installed version.
+
+If the overlay does not show in a game, set League to Borderless or Windowed mode.
 
 If League is not detected, make sure its client is open. Do not enter your Riot
 password or an API key into CapyHelp; neither is needed.
