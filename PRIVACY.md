@@ -1,6 +1,6 @@
 # Desktop app privacy
 
-This document describes CapyHelp 0.1.1's data flow. Other websites and services
+This document describes CapyHelp 0.7.0's data flow. Other websites and services
 linked from this repository have their own policies.
 
 ## No CapyHelp account
@@ -18,6 +18,13 @@ scoreboard through Riot's local Live Client Data API.
 This information is processed on your PC. It is not uploaded to the statistics
 crawler. Optional rune-page and item-set imports write the chosen configuration
 to your own client; they do not automate in-game inputs.
+
+## Saved on your PC
+
+For the Home page, CapyHelp keeps your recent games and LP history in a file in
+your Windows user folder (`%APPDATA%\com.capyhelp.desktop`). The client only
+returns recent games, so older ones are remembered there. The saved games can
+include the names of the other players in them. The file is not uploaded.
 
 ## Statistics
 

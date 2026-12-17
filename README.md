@@ -10,14 +10,26 @@ spend less of champion select switching between tabs. Explore options for your
 champion, lane opponent and enemy composition, then import a rune page and item
 set into your own League client.
 
-**Current build: 0.1.1 · Windows x64 · No CapyHelp account required**
+**Current build: 0.7.0 · Windows x64 · No CapyHelp account required**
 
 **[Website](https://capyhelp.online/) · [Releases](https://github.com/CapyHelp/capyhelp/releases) · [Report a bug](https://github.com/CapyHelp/capyhelp/issues/new/choose)**
 
-The first installer release is being prepared. Once published, the Windows
-installer will be available in the **Releases** section. This repository
-contains product documentation and release downloads; application source code
-is not published here.
+The Windows installer is in the **Releases** section. This repository contains
+product documentation and release downloads; application source code is not
+published here.
+
+## Light during your game
+
+CapyHelp is built to stay out of League's way. In our measurements on one PC:
+
+| | 0.6.1 | 0.7.0 |
+|---|---|---|
+| Memory in a game, window behind League or minimized | ~442 MB | **~38 MB** |
+| Memory with the window open | ~442 MB | ~270 MB |
+| Installed size | 83 MB | 60 MB |
+
+The in-game figures come from a simulated game. If you keep the window visible,
+for example on a second monitor, it uses about as much as with the window open.
 
 ## What it does
 
@@ -29,6 +41,12 @@ is not published here.
   you lock in your champion. Importing an item set does not buy items in-game.
 - **Lane matchup information:** early lane patterns, recall timings and historical
   gank tendencies from aggregated match timelines.
+- **Home page:** your rank and LP history, recent games, champions and one thing to
+  work on, read from your own League client and kept on your PC.
+- **Champion suggestions:** picks and bans based on your role, lane and both teams.
+- **In-game overlay:** a tiny strip with your last item, the one to buy now and the
+  next one. Move it anywhere and lock it. It needs Borderless or Windowed mode.
+- **Ability highlight:** a frame around the Q, W, E or R box you could level next.
 - **Live context:** item suggestions can adapt to visible scoreboard information,
   such as owned items and enemy scores.
 
@@ -46,8 +64,8 @@ rate may reflect game length, player skill or whether its buyer was already ahea
 
 ## Quick start
 
-1. Download `CapyHelp_0.1.1_x64-setup.exe` from Releases.
-2. Run the installer and open CapyHelp from the Start menu.
+1. Download `CapyHelp-Setup-0.7.0.exe` from Releases.
+2. Run it, press **Install**, then open CapyHelp.
 3. Open the League client and enter champion select.
 4. Review the suggestions and import your preferred loadout.
 
@@ -68,9 +86,8 @@ Read [Privacy](PRIVACY.md) and [Fair play](FAIR_PLAY.md) for details.
 
 ## Project status
 
-CapyHelp is an early desktop release. Version 0.1.1 fixes an installed-app startup
-issue involving Windows resource paths. A post-game summary is planned and is
-not currently available. Updates are installed manually from Releases.
+CapyHelp is an early desktop release. Updates are installed manually from
+Releases. See the [release notes](CHANGELOG.md) for what changed.
 
 Riot product review and production API access remain subject to Riot's approval.
 No approval or endorsement is claimed.

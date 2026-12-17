@@ -9,6 +9,12 @@ It does not play the game for you.
 - Information from the player's own local League client during champion select.
 - Visible scoreboard information for live context, where available.
 
+## In-game overlay
+
+The item strip and ability highlight are ordinary windows shown on top of League
+while it is in front. They do not inject into the game, read its memory or read
+your keys. They only show advice; you buy items and level abilities yourself.
+
 ## Gameplay boundaries
 
 - No champion movement, aiming, ability casting or last-hitting automation.
@@ -16,7 +22,8 @@ It does not play the game for you.
 - No fog-of-war information or enemy cooldown tracking.
 - No de-anonymization of hidden players.
 
-Rune-page and item-set imports are optional configuration actions in the player's
+Rune-page and item-set imports, and picking or banning a suggested champion with a
+button, are optional configuration actions in the player's
 own client. Summoner spell suggestions are choices for the player; the player
 remains responsible for the loadout and all gameplay decisions.
 
