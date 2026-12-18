@@ -1,6 +1,6 @@
 # Desktop app privacy
 
-This document describes CapyHelp 0.7.0's data flow. Other websites and services
+This document describes CapyHelp 0.7.2's data flow. Other websites and services
 linked from this repository have their own policies.
 
 ## No CapyHelp account
@@ -43,6 +43,11 @@ The app may load public champion and item artwork from CommunityDragon. That
 provider receives ordinary request metadata, including your IP address, when
 your PC requests those assets. This means the app should not be described as
 making no external network requests.
+
+When CapyHelp opens, it asks GitHub whether a newer version has been released,
+and it downloads the new setup if you choose Update. GitHub receives ordinary
+request metadata, including your IP address. No game data or account details are
+sent.
 
 GitHub hosts this repository and release downloads. Visiting GitHub, downloading
 an installer or opening an issue is subject to GitHub's own privacy practices.

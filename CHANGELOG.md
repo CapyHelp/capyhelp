@@ -1,5 +1,16 @@
 # Release notes
 
+## 0.7.2
+
+- Tell you when a new version is out, with an Update button that downloads it,
+  checks it, installs it and opens CapyHelp again. If you choose Not now, it asks
+  again after six more openings. It never asks during champ select or a game.
+- Fix the Ban button, which could stay greyed out on your ban turn.
+- Show your starting items first in the in-game bar.
+- Update the overlay almost instantly when you buy an item or level an ability.
+- Keep the overlay off the loading screen.
+- Remove the small hover boxes.
+
 ## 0.7.0
 
 - Use far less memory during a game: about 38 MB instead of about 442 MB when the

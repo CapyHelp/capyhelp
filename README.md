@@ -86,8 +86,8 @@ Read [Privacy](PRIVACY.md) and [Fair play](FAIR_PLAY.md) for details.
 
 ## Project status
 
-CapyHelp is an early desktop release. Updates are installed manually from
-Releases. See the [release notes](CHANGELOG.md) for what changed.
+CapyHelp is an early desktop release. CapyHelp tells
+you when a new version is out and can install it for you. See the [release notes](CHANGELOG.md) for what changed.
 
 Riot product review and production API access remain subject to Riot's approval.
 No approval or endorsement is claimed.
