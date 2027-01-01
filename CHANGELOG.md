@@ -1,5 +1,13 @@
 # Release notes
 
+## 0.8.1
+
+- During a game, the Live page and the in-game bar now show the max damage build,
+  with its runes.
+- Add a Win rate / Max damage switch to the Live page, in champ select and during a
+  game. Each remembers its own choice. Champ select and imports still start on Win
+  rate.
+
 ## 0.8.0
 
 - Add Max damage builds: a switch on every champion's build page shows the runes,

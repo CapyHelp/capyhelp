@@ -17,14 +17,14 @@ own Riot Developer API key or a separate Python installation.
 3. Run it and press **Install**. You can change the folder first.
 4. Press **Open CapyHelp**, then open the League client.
 
-The version 0.8.0 download is about 32 MB. Installed application files use roughly
+The version 0.8.1 download is about 32 MB. Installed application files use roughly
 85 MB, excluding WebView2 and growing user caches.
 
 The installer is not code-signed, so Windows may show a warning. You can compare
 the file's SHA-256 with the one in `checksums/`:
 
 ```powershell
-Get-FileHash .\CapyHelp-Setup-0.8.0.exe
+Get-FileHash .\CapyHelp-Setup-0.8.1.exe
 ```
 
 ## Update
