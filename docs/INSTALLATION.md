@@ -17,14 +17,14 @@ own Riot Developer API key or a separate Python installation.
 3. Run it and press **Install**. You can change the folder first.
 4. Press **Open CapyHelp**, then open the League client.
 
-The version 0.7.0 download is about 26 MB. Installed application files use roughly
-60 MB, excluding WebView2 and growing user caches.
+The version 0.8.0 download is about 32 MB. Installed application files use roughly
+85 MB, excluding WebView2 and growing user caches.
 
 The installer is not code-signed, so Windows may show a warning. You can compare
 the file's SHA-256 with the one in `checksums/`:
 
 ```powershell
-Get-FileHash .\CapyHelp-Setup-0.7.0.exe
+Get-FileHash .\CapyHelp-Setup-0.8.0.exe
 ```
 
 ## Update
@@ -35,7 +35,7 @@ games, LP history and settings. Automatic application updates are not currently 
 ## Check the connection
 
 When the local engine is ready, the app displays its patch and match count. The
-bundled 16.23 snapshot contains 118,607 matches. With League open, the app should
+bundled 16.24 snapshot contains 300,028 matches. With League open, the app should
 show that the client is connected. Coaching begins in champion select.
 
 ## Troubleshooting

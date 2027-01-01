@@ -10,7 +10,7 @@ spend less of champion select switching between tabs. Explore options for your
 champion, lane opponent and enemy composition, then import a rune page and item
 set into your own League client.
 
-**Current build: 0.7.0 · Windows x64 · No CapyHelp account required**
+**Current build: 0.8.0 · Windows x64 · No CapyHelp account required**
 
 **[Website](https://capyhelp.online/) · [Releases](https://github.com/CapyHelp/capyhelp/releases) · [Report a bug](https://github.com/CapyHelp/capyhelp/issues/new/choose)**
 
@@ -54,7 +54,7 @@ Recommendations offer options and context. You make the gameplay decisions.
 
 ## Dataset snapshot
 
-The bundled patch **16.23** snapshot contains **118,607 ranked matches**, primarily
+The bundled patch **16.24** snapshot contains **300,028 ranked matches**, primarily
 from **EUW, Korea, North America and Vietnam**. Not every champion, role or
 matchup has the same sample size.
 
@@ -64,7 +64,7 @@ rate may reflect game length, player skill or whether its buyer was already ahea
 
 ## Quick start
 
-1. Download `CapyHelp-Setup-0.7.0.exe` from Releases.
+1. Download `CapyHelp-Setup-0.8.0.exe` from Releases.
 2. Run it, press **Install**, then open CapyHelp.
 3. Open the League client and enter champion select.
 4. Review the suggestions and import your preferred loadout.

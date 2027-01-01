@@ -1,5 +1,38 @@
 # Release notes
 
+## 0.8.0
+
+- Add Max damage builds: a switch on every champion's build page shows the runes,
+  boots and items that deal the most damage by calculation, against a squishy,
+  average or tank target, in the order to buy them.
+- Champions keep the kind of items their players buy: ability power, attack
+  damage, or both for champions like Kai'Sa and Katarina.
+- Choose in Settings whether champ select, imports and the in-game bar use the
+  win rate build (the default) or the max damage build.
+- Max damage is a calculation: every ability hits, the target stands still, and
+  survival and range don't count.
+
+## 0.7.4
+
+- New statistics: 300,028 ranked matches from patch 16.24 (was 118,607 from
+  16.23), in equal parts from EUW, Korea, North America and Vietnam.
+- Starting items now come from real games for every common champion and role.
+- Ability orders now come from win rates in real games, and from your matchup when
+  it has enough games. Before, they were Riot's suggestions.
+- Rare off-role picks get a full six-item build: missing slots come from the
+  champion's main role and say so.
+- Boots and first items that fewer than 5% of players buy are no longer
+  recommended just because a few games went well.
+
+## 0.7.3
+
+- Add build styles to every champion's build page: AP, AD, hybrid and tank, each
+  from real games where players built that way. Styles with too few games are
+  shown as such instead of guessed.
+- For each style, show the most built boots and first three items next to the
+  ones with the best win rate. Small samples are evened out, so a few lucky games
+  can't come out on top.
+
 ## 0.7.2
 
 - Tell you when a new version is out, with an Update button that downloads it,
